@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Today | Greater Noida West weather</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="weather.css">
+</head>
+<body id="top">
+  <header>
+    <a class="logo" href="index.html">Weather these days<span>.</span></a>
+    <nav>
+      <a href="index.html" aria-current="page">Today</a>
+      <a href="hourly.html">Hourly</a>
+      <a href="week.html">7 days</a>
+    </nav>
+    <form aria-label="Temperature units">
+      <label><input type="radio" name="unit" checked>°C</label>
+      <label><input type="radio" name="unit" id="fahrenheit">°F</label>
+    </form>
+  </header>
+  <main>
+    <section class="now">
+      <img src="skyline.jpg" alt="Greater Noida West at night">
+      <div>
+        <h1>Greater Noida West</h1>
+        <p class="date">Wednesday</p>
+        <div class="reading">
+          <strong><span class="c">12°</span><span class="f">54°</span></strong>
+          <div>Overcast<p>Feels like <span class="c">10°</span><span class="f">50°</span></p></div>
+        </div>
+        <p class="range">High <span class="c">16°</span><span class="f">61°</span> &nbsp; / &nbsp; Low <span class="c">6°</span><span class="f">43°</span></p>
+      </div>
+    </section>
+    <dl>
+      <div><dt>Humidity</dt><dd>70%</dd></div>
+      <div><dt>Wind speed</dt><dd>10.9 km/h</dd></div>
+      <div><dt>Rain at 9 pm</dt><dd>0%</dd></div>
+      <div><dt>Sunrise</dt><dd>7:12 am</dd></div>
+      <div><dt>Sunset</dt><dd>5:33 pm</dd></div>
+    </dl>
+    <section class="chart">
+      <div class="row"><h2>Overnight temperature</h2><a href="hourly.html">All 24 hours →</a></div>
+      <div class="scroll">
+        <ol>
+          <li><span class="c">12°</span><span class="f">54°</span><small>9 PM</small></li>
+          <li><span class="c">11°</span><span class="f">52°</span><small>10 PM</small></li>
+          <li><span class="c">11°</span><span class="f">51°</span><small>11 PM</small></li>
+          <li><span class="c">10°</span><span class="f">51°</span><small>12 AM</small></li>
+          <li><span class="c">10°</span><span class="f">50°</span><small>1 AM</small></li>
+          <li><span class="c">10°</span><span class="f">49°</span><small>2 AM</small></li>
+          <li><span class="c">9°</span><span class="f">48°</span><small>3 AM</small></li>
+          <li><span class="c">8°</span><span class="f">47°</span><small>4 AM</small></li>
+          <li><span class="c">8°</span><span class="f">47°</span><small>5 AM</small></li>
+          <li><span class="c">8°</span><span class="f">46°</span><small>6 AM</small></li>
+          <li><span class="c">8°</span><span class="f">46°</span><small>7 AM</small></li>
+          <li><span class="c">9°</span><span class="f">48°</span><small>8 AM</small></li>
+        </ol>
+      </div>
+    </section>
+    <section class="outlook">
+      <h2>Tomorrow morning</h2>
+      <p>Expect <span class="c">8°</span><span class="f">46°</span> at 7 am, rising to <span class="c">10°</span><span class="f">50°</span> by 9 am. The forecast shows no rain during the school run.</p>
+      <a href="week.html">See the week ahead →</a>
+    </section>
+  </main>
+  <footer>
+    <p>Made by Kushagra</p>
+  </footer>
+</body>
+</html>
